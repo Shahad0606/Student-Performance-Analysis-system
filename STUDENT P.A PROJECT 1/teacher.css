@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #7b1fa2, #ff6fb1, #4fc3f7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container{
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+h1{
+    text-align: center;
+    color: #7b1fa2;
+    margin-bottom: 10px;
+}
+
+p{
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.form-box{
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus{
+    border-color: #7b1fa2;
+    box-shadow: 0 0 8px #d59cff;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+/* Save button */
+#saveBtn{
+    background: linear-gradient(90deg, #7b1fa2, #ff6fb1);
+}
+
+#saveBtn:hover{
+    transform: scale(1.03);
+}
+
+/* Logout button */
+#logoutBtn{
+    background: linear-gradient(90deg, #4fc3f7, #0288d1);
+}
+
+#logoutBtn:hover{
+    transform: scale(1.03);
+}
+
+/* Mobile responsive */
+@media (max-width: 500px){
+    .container{
+        padding: 20px;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+}
